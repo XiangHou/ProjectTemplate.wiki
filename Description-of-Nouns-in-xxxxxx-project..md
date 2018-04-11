@@ -1,7 +1,7 @@
 * ## Notice: We will in these nouns to describe the words relates xxxxxx Project.
 * ```About requirement```
-  * ```xxxxxx```: The DNA examination result for the people who took the DNA examination before.
-  * ```xxxxxx1```: The content relates a keyword which corresponds the data as a keyword type in ```xxxxxx```.
+  * ```AA```: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
+  * ```BB```: xxxxxxxxxxx ```AA```.
 
 * ```About development```
   * ```Sprint```: One week time to develop. Normally it means the period from Monday to Friday.
