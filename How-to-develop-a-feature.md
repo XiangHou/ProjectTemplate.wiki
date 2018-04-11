@@ -1,0 +1,11 @@
+1. Creating a branch from ```development``` branch, and name the branch as corresponding issue number(Execute person: Developer)
+    * Notice: for example, issue number is 5, the branch name should be issue_5. 
+1. Getting yourself to understand the requirement of the task(issue), and create the unit test code(Rspec BDD code) about the functional part. (Execute person: Developer)
+1. Making the Pull Request for the branch and please set the branch target as the development branch. (Execute person: Developer)
+1. Checking the unit test code whether it is suitable for the requirement of the task.  If the unit test code is suitable for the requirement then send a comment technical leader in order to check the code.(Execute person: PM)
+1. Checking the code in the technical area, if the code is no problem, send a comment to let the developer know. (Execute person: Technical leader)
+1. In case of that there is no problem in the test code, commit the functional code and TDD code into the same branch and making sure the all unit test to run as all pass. (Execute person: Developer)
+1. Waiting for the result from CI. If there is no error then set the reviewer as the technical leader. (Execute person: Developer)
+1. If there is no problem in code, approving the pull request in GitHub.(Execute person: Technical Leader)
+1. Merging the code into development branch if the there is no conflict about PR.(Execute person: PM)
+1. Closing the task.(Execute person: PM)
